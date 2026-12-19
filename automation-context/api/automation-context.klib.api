@@ -1,0 +1,34 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <com.anatero.cmp:automation-context>
+abstract fun interface com.anatero.cmp.automationcontext/AutomationIdListener { // com.anatero.cmp.automationcontext/AutomationIdListener|null[0]
+    abstract fun onBounds(kotlin/String, androidx.compose.ui.geometry/Rect?) // com.anatero.cmp.automationcontext/AutomationIdListener.onBounds|onBounds(kotlin.String;androidx.compose.ui.geometry.Rect?){}[0]
+}
+
+final class com.anatero.cmp.automationcontext/AutomationIdRegistry : com.anatero.cmp.automationcontext/AutomationIdListener { // com.anatero.cmp.automationcontext/AutomationIdRegistry|null[0]
+    constructor <init>() // com.anatero.cmp.automationcontext/AutomationIdRegistry.<init>|<init>(){}[0]
+
+    final val bounds // com.anatero.cmp.automationcontext/AutomationIdRegistry.bounds|{}bounds[0]
+        final fun <get-bounds>(): kotlinx.coroutines.flow/StateFlow<kotlin.collections/Map<kotlin/String, androidx.compose.ui.geometry/Rect>> // com.anatero.cmp.automationcontext/AutomationIdRegistry.bounds.<get-bounds>|<get-bounds>(){}[0]
+
+    final fun onBounds(kotlin/String, androidx.compose.ui.geometry/Rect?) // com.anatero.cmp.automationcontext/AutomationIdRegistry.onBounds|onBounds(kotlin.String;androidx.compose.ui.geometry.Rect?){}[0]
+}
+
+final val com.anatero.cmp.automationcontext/LocalAutomationIdListener // com.anatero.cmp.automationcontext/LocalAutomationIdListener|{}LocalAutomationIdListener[0]
+    final fun <get-LocalAutomationIdListener>(): androidx.compose.runtime/ProvidableCompositionLocal<com.anatero.cmp.automationcontext/AutomationIdListener?> // com.anatero.cmp.automationcontext/LocalAutomationIdListener.<get-LocalAutomationIdListener>|<get-LocalAutomationIdListener>(){}[0]
+final val com.anatero.cmp.automationcontext/ModifierLocalAutomationContext // com.anatero.cmp.automationcontext/ModifierLocalAutomationContext|{}ModifierLocalAutomationContext[0]
+    final fun <get-ModifierLocalAutomationContext>(): androidx.compose.ui.modifier/ProvidableModifierLocal<kotlin/String> // com.anatero.cmp.automationcontext/ModifierLocalAutomationContext.<get-ModifierLocalAutomationContext>|<get-ModifierLocalAutomationContext>(){}[0]
+final val com.anatero.cmp.automationcontext/com_anatero_cmp_automationcontext_AutomationIdRegistry$stableprop // com.anatero.cmp.automationcontext/com_anatero_cmp_automationcontext_AutomationIdRegistry$stableprop|#static{}com_anatero_cmp_automationcontext_AutomationIdRegistry$stableprop[0]
+
+final fun (androidx.compose.ui/Modifier).com.anatero.cmp.automationcontext/automationButton(kotlin/String, androidx.compose.runtime/Composer?, kotlin/Int): androidx.compose.ui/Modifier // com.anatero.cmp.automationcontext/automationButton|automationButton@androidx.compose.ui.Modifier(kotlin.String;androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun (androidx.compose.ui/Modifier).com.anatero.cmp.automationcontext/automationContext(kotlin/String, androidx.compose.runtime/Composer?, kotlin/Int): androidx.compose.ui/Modifier // com.anatero.cmp.automationcontext/automationContext|automationContext@androidx.compose.ui.Modifier(kotlin.String;androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun (androidx.compose.ui/Modifier).com.anatero.cmp.automationcontext/automationId(kotlin/String, androidx.compose.runtime/Composer?, kotlin/Int): androidx.compose.ui/Modifier // com.anatero.cmp.automationcontext/automationId|automationId@androidx.compose.ui.Modifier(kotlin.String;androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun (androidx.compose.ui/Modifier).com.anatero.cmp.automationcontext/automationIndex(kotlin/Int, androidx.compose.runtime/Composer?, kotlin/Int): androidx.compose.ui/Modifier // com.anatero.cmp.automationcontext/automationIndex|automationIndex@androidx.compose.ui.Modifier(kotlin.Int;androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun (androidx.compose.ui/Modifier).com.anatero.cmp.automationcontext/automationText(kotlin/String, androidx.compose.runtime/Composer?, kotlin/Int): androidx.compose.ui/Modifier // com.anatero.cmp.automationcontext/automationText|automationText@androidx.compose.ui.Modifier(kotlin.String;androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun (androidx.compose.ui/Modifier).com.anatero.cmp.automationcontext/automationTextField(kotlin/String, androidx.compose.runtime/Composer?, kotlin/Int): androidx.compose.ui/Modifier // com.anatero.cmp.automationcontext/automationTextField|automationTextField@androidx.compose.ui.Modifier(kotlin.String;androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun com.anatero.cmp.automationcontext/com_anatero_cmp_automationcontext_AutomationIdRegistry$stableprop_getter(): kotlin/Int // com.anatero.cmp.automationcontext/com_anatero_cmp_automationcontext_AutomationIdRegistry$stableprop_getter|com_anatero_cmp_automationcontext_AutomationIdRegistry$stableprop_getter(){}[0]

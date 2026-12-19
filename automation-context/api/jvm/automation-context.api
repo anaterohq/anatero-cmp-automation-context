@@ -1,0 +1,25 @@
+public final class com/anatero/cmp/automationcontext/AutomationContextKt {
+	public static final fun automationButton (Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/Modifier;
+	public static final fun automationContext (Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/Modifier;
+	public static final fun automationIndex (Landroidx/compose/ui/Modifier;ILandroidx/compose/runtime/Composer;I)Landroidx/compose/ui/Modifier;
+	public static final fun automationText (Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/Modifier;
+	public static final fun automationTextField (Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/Modifier;
+	public static final fun getLocalAutomationIdListener ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+	public static final fun getModifierLocalAutomationContext ()Landroidx/compose/ui/modifier/ProvidableModifierLocal;
+}
+
+public final class com/anatero/cmp/automationcontext/AutomationContext_jvmKt {
+	public static final fun automationId (Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/Modifier;
+}
+
+public abstract interface class com/anatero/cmp/automationcontext/AutomationIdListener {
+	public abstract fun onBounds (Ljava/lang/String;Landroidx/compose/ui/geometry/Rect;)V
+}
+
+public final class com/anatero/cmp/automationcontext/AutomationIdRegistry : com/anatero/cmp/automationcontext/AutomationIdListener {
+	public static final field $stable I
+	public fun <init> ()V
+	public final fun getBounds ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun onBounds (Ljava/lang/String;Landroidx/compose/ui/geometry/Rect;)V
+}
+
